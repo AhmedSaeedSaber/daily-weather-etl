@@ -39,3 +39,5 @@ python src/report.py       # writes output/monthly_hdd.csv
 `output/weather.db` is ignored by git; `output/monthly_hdd.csv` is committed so the numbers can be read without running anything.
 
 **Files.** `src/extract.py`, `src/load.py`, `src/reconcile.py`, `src/report.py`, `sql/schema.sql`, `sql/monthly_heating_degree_days.sql`, `data/raw/` the untouched API responses, `output/monthly_hdd.csv`, `EXPLAINER.ar.md` a short Arabic walkthrough for talking about this in an interview.
+
+**Arabic walkthrough:** [`EXPLAINER.ar.md`](EXPLAINER.ar.md) - the same project explained in Arabic, with the three questions an interviewer asks (what was the question, what I did, what I would do differently) and my answers to each.
